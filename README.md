@@ -6,7 +6,14 @@ I'm a Software Development Engineer at **Nickelfox Technologies**, working on Dj
 
 I care about clean APIs, sensible schemas, and code the next engineer can read.
 
-> **Note:** Most of my daily commits and professional work for Nickelfox are tracked on my work account: [@om-nickelfox](https://github.com/om-nickelfox).
+## GitHub activity
+
+This calendar combines my contributions on [@omgupta2202](https://github.com/omgupta2202) and [@om-nickelfox](https://github.com/om-nickelfox), where I do most of my work for Nickelfox. It updates daily.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omgupta2202/omgupta2202/activity/contributions-dark.svg">
+  <img alt="Combined GitHub contributions from both accounts over the past year" width="100%" src="https://raw.githubusercontent.com/omgupta2202/omgupta2202/activity/contributions-light.svg">
+</picture>
 
 ---
 
