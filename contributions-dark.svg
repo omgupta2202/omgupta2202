@@ -1,15 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 205" width="870" height="205" role="img" aria-labelledby="title desc">
 <title id="title">4,858 contributions across 259 active days</title>
-<desc id="desc">GitHub activity for omgupta2202 and om-nickelfox from Jan 1, 2026 – Dec 31, 2026. Each square represents a day.</desc>
+<desc id="desc">GitHub activity for omgupta2202 and om-nickelfox from Jan 2, 2026 – Jan 1, 2027. Each square represents a day.</desc>
 <rect x=".5" y=".5" width="869" height="204" rx="9" fill="none" stroke="#3d444d"/>
 <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#b1bac4">
 <text x="18" y="28" font-weight="600" font-size="16" fill="#f0f6fc">4,858 contributions</text>
-<text x="852" y="28" text-anchor="end" font-size="13">Jan 1, 2026 – Dec 31, 2026</text>
+<text x="852" y="28" text-anchor="end" font-size="13">Jan 2, 2026 – Jan 1, 2027</text>
 <text x="18" y="89">Mon</text>
 <text x="18" y="119">Wed</text>
 <text x="18" y="149">Fri</text>
-<text x="59" y="53">Jan</text>
-<rect x="59" y="124" width="12" height="12" rx="2.4" fill="#151b23" stroke="#f0f6fc" stroke-opacity=".08"><title>2026-01-01: 0 contributions</title></rect>
 <rect x="59" y="139" width="12" height="12" rx="2.4" fill="#151b23" stroke="#f0f6fc" stroke-opacity=".08"><title>2026-01-02: 0 contributions</title></rect>
 <rect x="59" y="154" width="12" height="12" rx="2.4" fill="#151b23" stroke="#f0f6fc" stroke-opacity=".08"><title>2026-01-03: 0 contributions</title></rect>
 <rect x="74" y="64" width="12" height="12" rx="2.4" fill="#151b23" stroke="#f0f6fc" stroke-opacity=".08"><title>2026-01-04: 0 contributions</title></rect>
@@ -385,6 +383,7 @@
 <rect x="839" y="94" width="12" height="12" rx="2.4" fill="#0e4429" stroke="#f0f6fc" stroke-opacity=".08"><title>2026-12-29: 1 contribution</title></rect>
 <rect x="839" y="109" width="12" height="12" rx="2.4" fill="#006d32" stroke="#f0f6fc" stroke-opacity=".08"><title>2026-12-30: 6 contributions</title></rect>
 <rect x="839" y="124" width="12" height="12" rx="2.4" fill="#151b23" stroke="#f0f6fc" stroke-opacity=".08"><title>2026-12-31: 0 contributions</title></rect>
+<rect x="839" y="139" width="12" height="12" rx="2.4" fill="#151b23" stroke="#f0f6fc" stroke-opacity=".08"><title>2027-01-01: 0 contributions</title></rect>
 <text x="18" y="189">259 active days</text>
 <text x="703" y="189">Less</text>
 <rect x="736" y="179" width="12" height="12" rx="2.4" fill="#151b23" stroke="#f0f6fc" stroke-opacity=".08"></rect>
